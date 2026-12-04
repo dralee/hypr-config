@@ -478,16 +478,25 @@ hl.window_rule({
 
 hl.window_rule({
     name = "flameshot-multi-display-fix",
-    animation = "fade",
-    rounding = 0,
-    border_size = 0,
-    fullscreen_state = "0 0",
+	match = { class = "^(flameshot)$" },
+
     float = true,
-    pin = true,
-    monitor = "HDMI-A-4",
+    monitor = 1,
     move = "0 0",
-    size = "(monitor_w*2) (monitor_h)",
-    match = { class = "flameshot" }
+    border_size = 0,
+    pin = true,
+    fullscreen_state = "0 2",
+	size = "(monitor_w*2) (monitor_h)",
+	animation = "fade",
+    rounding = 0,
+    -- border_size = 0,
+    -- fullscreen_state = "0 0",
+    -- float = true,
+    -- pin = true,
+    -- monitor = "HDMI-A-4",
+    -- move = "0 0",
+    -- size = "(monitor_w*2) (monitor_h)",
+    -- match = { class = "flameshot" }
 })
 -- set this to your leftmost monitor id, otherwise you have to move your cursor to the leftmost monitor
 -- before executing flameshot

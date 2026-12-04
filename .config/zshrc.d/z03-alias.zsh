@@ -28,6 +28,7 @@ alias audio-switch='$HOME/.config/shells/audio-switch.sh'
 alias auto-jetbrains-upgrade='$HOME/Application/shells/auto-jetbrains-upgrade.sh'
 alias auto-mihomo-upgrade='$HOME/Application/shells/auto-mihomo-upgrade.sh'
 alias auto-mihomo-ver='$HOME/Application/shells/auto-mihomo-latest-ver.sh'
+alias sing-box-config='$HOME/Application/shells/sing-box-config.sh'
 alias auto-upgrade-qq='$HOME/Application/shells/auto-upgrade-qq.sh'
 alias auto-upgrade-redis-insight='$HOME/Application/shells/auto-upgrade-redis-insight.sh'
 alias backup-mobile='$HOME/Application/shells/backup-mobile.sh'
@@ -36,6 +37,8 @@ alias loop-call='$HOME/Application/shells/request/loop-call.sh'
 alias request-for='$HOME/Application/shells/request/request-for-url.sh'
 alias wg-down='sudo systemctl stop wg-quick@wg0'
 alias wg-up='sudo systemctl start wg-quick@wg0'
+
+alias daily-upgrade='$HOME/Application/shells/env/daily-upgrade.sh'
 
 # ip for public
 alias ipx='curl -L -s http://ipecho.net/plain, curl -L -s http://whatismijnip.nl'
