@@ -197,6 +197,7 @@ hl.window_rule({
 hl.window_rule({
     name = "dralee shot",
     float = true,
+	size = "monitor_w*0.8 monitor_h*0.8",
     match = {initial_title = "dralee-shot.*"}
 })
 hl.window_rule({
