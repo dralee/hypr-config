@@ -39,7 +39,8 @@ hl.bind(mainMod .. " + F", hl.dsp.exec_cmd("fullscreen"))
 hl.bind(mainMod .. " + CTRL + C", hl.dsp.exec_cmd("centerwindow"))
 -- shot
 -- hl.bind("CTRL + ALT + A", hl.dsp.exec_cmd("hyprshot-gui"))
-hl.bind("CTRL + ALT + A", hl.dsp.exec_cmd("XDG_CURRENT_DESKTOP=sway QT_QPA_PLATFORM=wayland flameshot gui"))
+hl.bind("CTRL + ALT + A", hl.dsp.exec_cmd("dralee-shot capture --edit"))
+hl.bind("CTRL + SHIFT + ALT + A", hl.dsp.exec_cmd("XDG_CURRENT_DESKTOP=sway QT_QPA_PLATFORM=wayland flameshot gui"))
 hl.bind("CTRL + ALT + Q", hl.dsp.exec_cmd("hyprshot -m region -s --clipboard-only"))                        -- 只保存到剪切板
 --hl.bind("CTRL + ALT + E", hl.dsp.exec_cmd("hyprshot -m region -r - | swappy -f"))                           -- 编辑截图
 hl.bind("CTRL + ALT + E", hl.dsp.exec_cmd("grim -g \"$(slurp)\" - | swappy -f -"))                           -- 编辑截图
