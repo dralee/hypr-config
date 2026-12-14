@@ -195,6 +195,11 @@ hl.window_rule({
     match = {initial_class = "org.dralee.*"}
 })
 hl.window_rule({
+    name = "dralee shot",
+    float = true,
+    match = {initial_title = "dralee-shot.*"}
+})
+hl.window_rule({
     name = "pcmanfm",
     float = true,
     match = {initial_class = "(pcmanfm|Pcmanfm)" }
@@ -371,7 +376,7 @@ hl.window_rule({
     float = true,
     match = {
         initial_class = "jetbrains-rider",
-        title = "Commit:.*"
+    	initial_title = "(Commit:.*)"
     }
 })
 hl.window_rule({
