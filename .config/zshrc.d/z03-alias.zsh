@@ -38,6 +38,7 @@ alias request-for='$HOME/Application/shells/request/request-for-url.sh'
 alias wg-down='sudo systemctl stop wg-quick@wg0'
 alias wg-up='sudo systemctl start wg-quick@wg0'
 
+alias deb-install='$HOME/Application/shells/deb-install.sh'
 alias daily-upgrade='$HOME/Application/shells/env/daily-upgrade.sh'
 
 # ip for public
@@ -70,6 +71,7 @@ if [[ "$HYPR_RUN_PC_ENV" = "work" ]];then
 	alias fdmodelgen='cd $HOME/f/workspace/github/FDSimpleModelGenerator/FDSimpleModelGenerator && dotnet run --urls="http://*:7201" && cd -'
 	alias harness='$HOME/Application/shells/harness.sh'
 	alias clean-logs-date='$HOME/Application/shells/clean-logs-date.sh'
+	alias z9-clone-new="$HOME/Application/shells/z9_pro_new_temp.sh"
 fi
 
 alias del='mv -t ~/.local/share/Trash/files/ --backup'

@@ -37,6 +37,20 @@ for i = 1, 10 do
     hl.bind(mainMod .. " + CTRL + SHIFT + " .. key,     hl.dsp.window.move({ workspace = i, follow = false }))
 end
 
+-- move window direction
+hl.bind(mainMod .. " + ALT + H", hl.dsp.window.move({ direction = "left" }))
+hl.bind(mainMod .. " + ALT + L", hl.dsp.window.move({ direction = "right" }))
+hl.bind(mainMod .. " + ALT + K", hl.dsp.window.move({ direction = "up" }))
+hl.bind(mainMod .. " + ALT + J", hl.dsp.window.move({ direction = "down" }))
+
+-- Switch between windows in a floating workspaces
+hl.bind(mainMod .. " + Tab", function ()
+	-- Change focus to another window
+	hl.dispatch(hl.dsp.window.cycle_next())
+	-- Bring it to the top
+ 	hl.dispatch(hl.dsp.window.after_zorder({ mode = "top" }))
+end)
+
 -- Example special workspace (scratchpad)
 hl.bind(mainMod .. " + S",         hl.dsp.workspace.toggle_special("magic"))
 hl.bind(mainMod .. " + SHIFT + S", hl.dsp.window.move({ workspace = "special:magic" }))
