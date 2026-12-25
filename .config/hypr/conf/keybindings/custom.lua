@@ -36,7 +36,7 @@ hl.define_submap("resize", function()
 end)
 
 -- lock hyprlock
-hl.bind(mainMod .. " + L", hl.dsp.exec_cmd("$HOME/.config/hypr/hyprlock.sh"))
+hl.bind(mainMod .. " + SHIFT + L", hl.dsp.exec_cmd("$HOME/.config/hypr/hyprlock.sh"))
 hl.bind(mainMod .. " + O", hl.dsp.exec_cmd("wlogout"))
 -- window
 hl.bind(mainMod .. " + F", hl.dsp.exec_cmd("fullscreen"))
