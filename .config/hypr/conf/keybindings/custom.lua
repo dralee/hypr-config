@@ -31,6 +31,11 @@ hl.define_submap("resize", function()
     hl.bind("H", hl.dsp.window.resize({ x = -10, y = 0, relative = true}), { repeating = true })
     hl.bind("K", hl.dsp.window.resize({ x = 0, y = 10, relative = true}), { repeating = true })
     hl.bind("J", hl.dsp.window.resize({ x = 0, y = -10, relative = true}), { repeating = true })
+	-- large size
+    hl.bind("ALT + L", hl.dsp.window.resize({ x = 100, y = 0, relative = true}), { repeating = true })
+    hl.bind("ALT + H", hl.dsp.window.resize({ x = -100, y = 0, relative = true}), { repeating = true })
+    hl.bind("ALT + K", hl.dsp.window.resize({ x = 0, y = 100, relative = true}), { repeating = true })
+    hl.bind("ALT + J", hl.dsp.window.resize({ x = 0, y = -100, relative = true}), { repeating = true })
     -- Use `reset` to go back to the global submap
     hl.bind("escape", hl.dsp.submap("reset"))
 end)
